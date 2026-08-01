@@ -1,0 +1,310 @@
+/* website Style */
+
+body{
+
+    text-align:center;
+
+    /* Background Color */
+    background:#f2f2f2;
+
+    /* Font */
+    font-family:Arial;
+
+}
+
+/* Heading Style */
+
+h1{
+
+    color:darkblue;
+
+}
+
+/* Link Style */
+
+a{
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    color:black;
+
+}
+
+
+a:hover{
+
+    color:red;
+
+}
+
+/* ========================================= */
+/* Bangladesh Flag */
+/* ========================================= */
+
+/*Flag Box */
+.bd-flag{
+
+    /* Flag  Width */
+    width:400px;
+
+    /* Flag Height */
+    height:250px;
+
+    /* Green Color */
+    background:green;
+
+    /* Circle */
+    position:relative;
+
+    /* Center */
+    margin:30px auto;
+
+}
+
+/* Red Circle */
+.bd-circle{
+
+    width:120px;
+
+    height:120px;
+
+    background:red;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:65px;
+
+    left:120px;
+
+}
+
+/* ============================= */
+/* Norway Flag */
+/* ============================= */
+
+/* Flag Container */
+.norway-flag{
+
+    width:400px;
+    height:250px;
+    background:#BA0C2F;
+    position:relative;
+    margin:30px auto;
+
+}
+
+/* Vertical White Line */
+.white-vertical{
+
+    width:60px;
+    height:250px;
+    background:white;
+    position:absolute;
+    left:110px;
+
+}
+
+/* Horizontal White Line */
+.white-horizontal{
+
+    width:400px;
+    height:60px;
+    background:white;
+    position:absolute;
+    top:95px;
+
+}
+
+/* Vertical Blue Line */
+.blue-vertical{
+
+    width:30px;
+    height:250px;
+    background:#00205B;
+    position:absolute;
+    left:125px;
+
+}
+
+/* Horizontal Blue Line */
+.blue-horizontal{
+
+    width:400px;
+    height:30px;
+    background:#00205B;
+    position:absolute;
+    top:110px;
+
+}
+
+
+/* ============================= */
+/* Japan Flag */
+/* ============================= */
+
+/* Flag Container */
+.japan-flag{
+
+    width:400px;
+    height:250px;
+    background:white;
+    border:2px solid black;
+    position:relative;
+    margin:30px auto;
+
+}
+
+/* Red Circle */
+.japan-circle{
+
+    width:120px;
+    height:120px;
+    background:red;
+    border-radius:50%;
+    position:absolute;
+    top:65px;
+    left:140px;
+
+}
+
+/* ============================= */
+/* Canada Flag */
+/* ============================= */
+
+/* Flag Container */
+.canada-flag{
+
+    width:400px;
+    height:250px;
+    display:flex;
+    margin:30px auto;
+
+}
+
+/* Left Red Part */
+.left-red{
+
+    width:100px;
+    height:250px;
+    background:red;
+
+}
+
+/* White Middle Part */
+.middle-white{
+
+    width:200px;
+    height:250px;
+    background:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* Right Red Part */
+.right-red{
+
+    width:100px;
+    height:250px;
+    background:red;
+
+}
+
+/* Maple Leaf */
+.leaf{
+
+    font-size:90px;
+
+}
+
+
+/* ============================= */
+/* Germany Flag */
+/* ============================= */
+
+/* Flag Container */
+.germany-flag{
+
+    width:400px;
+    height:250px;
+    margin:30px auto;
+
+}
+
+/* Black Stripe */
+.black{
+
+    width:400px;
+    height:83px;
+    background:black;
+
+}
+
+/* Red Stripe */
+.red{
+
+    width:400px;
+    height:84px;
+    background:red;
+
+}
+
+/* Yellow Stripe */
+.yellow{
+
+    width:400px;
+    height:83px;
+    background:gold;
+
+}
+
+
+/* ============================= */
+/* Italy Flag */
+/* ============================= */
+
+/* Flag Container */
+.italy-flag{
+
+    width:400px;
+    height:250px;
+    display:flex;
+    margin:30px auto;
+
+}
+
+/* Green Stripe */
+.green{
+
+    width:133px;
+    height:250px;
+    background:green;
+
+}
+
+/* White Stripe */
+.white{
+
+    width:134px;
+    height:250px;
+    background:white;
+    border-top:1px solid lightgray;
+    border-bottom:1px solid lightgray;
+
+}
+
+/* Red Stripe */
+.italy-red{
+
+    width:133px;
+    height:250px;
+    background:red;
+
+}
+
